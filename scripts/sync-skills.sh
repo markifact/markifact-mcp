@@ -68,6 +68,17 @@ for src in shared/agents/*.md; do
 done
 echo "✓ Claude Code agent    → agents/"
 
+# Cursor reads these root copies through .cursor-plugin/plugin.json and documents
+# only name and description in skill, agent and command frontmatter, so the root
+# copies keep only those two keys (Claude-specific ones such as argument-hint,
+# disable-model-invocation, model and the agent's skills list are dropped).
+for f in commands/*.md agents/*.md skills/*/SKILL.md; do
+  awk 'NR==1 && /^---$/ {fm=1; print; next}
+       fm && /^---$/ {fm=0; print; next}
+       fm { if ($0 ~ /^[A-Za-z_-]+:/) keep = ($0 ~ /^(name|description):/); if (keep) print; next }
+       {print}' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+done
+
 # The Claude plugin itself lives in plugins/claude/markifact (marketplace.json
 # source), so the directory scans only Claude's files, not the other tools'.
 # The plugin directory refuses frontmatter keys outside its allowed list from
