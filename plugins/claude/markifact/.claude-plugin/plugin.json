@@ -1,6 +1,6 @@
 {
   "name": "markifact",
-  "displayName": "Markifact - Ads & Analytics",
+  "displayName": "Markifact",
   "version": "1.0.12",
   "icon": "./assets/icon.png",
   "description": "Run Google Ads, Meta Ads, GA4, TikTok Ads, LinkedIn Ads, Shopify and 50+ more from Claude. Audit accounts, launch campaigns and pull reports, with your approval on every change.",
