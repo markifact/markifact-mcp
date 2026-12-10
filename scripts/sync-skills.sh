@@ -10,7 +10,7 @@
 #   commands/<name>.md                 (Claude Code  — slash commands)
 #   skills/<name>/SKILL.md             (Claude Code  — model-invocable skills)
 #   agents/<name>.md                   (Claude Code  — sub-agents)
-#   plugins/claude/markifact/{commands,skills,agents}/ (Claude plugin, copies of the three above)
+#   plugins/claude/markifact/skills/  (Claude plugin, copy of skills/ only)
 #   gemini/commands/markifact/*.toml   (Gemini CLI   — slash commands as TOML)
 #   plugins/codex/markifact/AGENTS.md  (Codex CLI    — single concatenated prompt)
 #   plugins/hermes/markifact/skills/   (Hermes Agent — portable Agent Plugins v1 skills)
@@ -29,7 +29,7 @@ if [[ "${1:-}" == "--check" ]]; then
   CHECK_MODE=1
 fi
 
-OUT_PATHS=(commands skills agents gemini/commands/markifact plugins/codex/markifact/AGENTS.md plugins/hermes/markifact/skills plugins/antigravity/markifact/skills plugins/claude/markifact/commands plugins/claude/markifact/skills plugins/claude/markifact/agents)
+OUT_PATHS=(commands skills agents gemini/commands/markifact plugins/codex/markifact/AGENTS.md plugins/hermes/markifact/skills plugins/antigravity/markifact/skills plugins/claude/markifact/skills)
 
 # Capture pre-state for --check
 if [[ $CHECK_MODE -eq 1 ]]; then
@@ -84,9 +84,10 @@ done
 # The plugin directory refuses frontmatter keys outside its allowed list from
 # non-Verified orgs (user-invocable, disable-model-invocation, argument-hint,
 # model, and the agent's skills list were refused), so this copy keeps only
-# name and description.
-cp -R commands skills agents plugins/claude/markifact/
-for f in plugins/claude/markifact/{commands/*.md,agents/*.md,skills/*/SKILL.md}; do
+# name and description. It ships the skills only, no commands or agent, to keep
+# the directory review small.
+cp -R skills plugins/claude/markifact/
+for f in plugins/claude/markifact/skills/*/SKILL.md; do
   awk 'NR==1 && /^---$/ {fm=1; print; next}
        fm && /^---$/ {fm=0; print; next}
        fm { if ($0 ~ /^[A-Za-z_-]+:/) keep = ($0 ~ /^(name|description):/); if (keep) print; next }

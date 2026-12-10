@@ -11,7 +11,7 @@ Run Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, GA4, Shopify, HubSpot and 50
 - **Organic social:** Facebook Pages, Instagram, LinkedIn, TikTok, YouTube
 - **CRM, email and data:** HubSpot, Klaviyo, Google Sheets, BigQuery, Google Slides, Google Docs, SharePoint
 
-This folder is the Claude plugin: `.claude-plugin/plugin.json`, `.mcp.json`, two reference skills, a performance-marketer agent and seven workflow commands. It ships no code and installs no dependencies.
+This folder is the Claude plugin: `.claude-plugin/plugin.json`, `.mcp.json` and one skill. It ships no code and installs no dependencies.
 
 ## Install
 
@@ -28,12 +28,8 @@ On first use Claude opens Markifact's sign-in in your browser (OAuth with PKCE a
 
 | Component | Role |
 |---|---|
-| `performance-marketer` agent | The operating protocol: discover, inspect, resolve account, run, verify |
+| `markifact` MCP server | Markifact's hosted server at `https://api.markifact.com/mcp` |
 | `getting-started` skill | How to find, inspect and run operations, pick connections and accounts, work with files, and confirm before any change |
-| `/launch-google-search`, `/launch-pmax`, `/launch-meta-campaign` | Full campaign builds, created paused for review |
-| `/edit-meta-creative`, `/rotate-creative` | Creative changes and rotation |
-| `/negative-keyword-sweep` | Find wasted spend in search terms and add negatives |
-| `/diagnose-underperformer` | Structured decision tree for a campaign that stopped converting |
 
 ## Disclosure
 
@@ -41,6 +37,6 @@ This plugin creates and edits real ad campaigns that spend real budgets. The MCP
 
 ## Source of truth
 
-The skills, agent and commands here are generated from [`shared/`](../../../shared/) by [`scripts/sync-skills.sh`](../../../scripts/sync-skills.sh). Do not edit them directly.
+The skill here is generated from [`shared/`](../../../shared/) by [`scripts/sync-skills.sh`](../../../scripts/sync-skills.sh). Do not edit them directly.
 
 Privacy: <https://www.markifact.com/privacy-policy> · Terms: <https://www.markifact.com/terms-conditions> · Support: <contact@markifact.com>
