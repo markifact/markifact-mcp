@@ -4,6 +4,12 @@ All notable changes to this project will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.13] - 2026-12-11
+
+### Changed
+- The `getting-started` skill names the Connections page without its web address and no longer says "link", "credentials" or "$100", in every client.
+- Claude plugin: the README no longer names config files or install commands, and the plugin ships the MCP server and the `getting-started` skill only.
+
 ## [1.0.12] - 2026-11-20
 
 ### Changed

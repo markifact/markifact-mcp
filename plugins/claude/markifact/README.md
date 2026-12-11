@@ -1,6 +1,6 @@
-# Markifact - Ads & Analytics for Claude
+# Markifact for Claude
 
-Run Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, GA4, Shopify, HubSpot and 50+ more platforms from Claude. 1000+ operations through Markifact's hosted MCP server, with approval required before any write.
+Run Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, GA4, Shopify, HubSpot and 50+ more platforms from Claude. 1000+ operations through Markifact's hosted MCP server, with your approval before any change.
 
 ## Works with
 
@@ -11,32 +11,15 @@ Run Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, GA4, Shopify, HubSpot and 50
 - **Organic social:** Facebook Pages, Instagram, LinkedIn, TikTok, YouTube
 - **CRM, email and data:** HubSpot, Klaviyo, Google Sheets, BigQuery, Google Slides, Google Docs, SharePoint
 
-This folder is the Claude plugin: `.claude-plugin/plugin.json`, `.mcp.json` and one skill. It ships no code and installs no dependencies.
-
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add markifact/markifact-mcp
-/plugin install markifact@markifact
-```
-
-On first use Claude opens Markifact's sign-in in your browser (OAuth with PKCE and dynamic client registration; no API keys). Sign in, then connect your ad accounts at <https://www.markifact.com/app/connections>.
-
 ## What it adds
 
-| Component | Role |
-|---|---|
-| `markifact` MCP server | Markifact's hosted server at `https://api.markifact.com/mcp` |
-| `getting-started` skill | How to find, inspect and run operations, pick connections and accounts, work with files, and confirm before any change |
+- The Markifact MCP server, hosted by Markifact.
+- A `getting-started` skill: how to find, inspect and run operations, pick connections and accounts, work with files, and confirm before any change.
+
+## How it works
+
+The first time Claude uses Markifact, it asks you to sign in to Markifact. Then connect your ad accounts on the Connections page in the Markifact app.
 
 ## Disclosure
 
-This plugin creates and edits real ad campaigns that spend real budgets. The MCP server separates read operations from write operations, and every write needs your confirmation first.
-
-## Source of truth
-
-The skill here is generated from [`shared/`](../../../shared/) by [`scripts/sync-skills.sh`](../../../scripts/sync-skills.sh). Do not edit them directly.
-
-Privacy: <https://www.markifact.com/privacy-policy> · Terms: <https://www.markifact.com/terms-conditions> · Support: <contact@markifact.com>
+This plugin creates and edits real ad campaigns that spend real budgets. Read and write operations are separate, and every write needs your confirmation first.
