@@ -76,6 +76,28 @@
       }
     },
     {
+      "name": "markifact-google-ads",
+      "source": "./plugins/claude/google-ads",
+      "version": "1.0.14",
+      "description": "Run Google Ads from Claude: audit accounts, pull reports, find wasted spend, manage keywords, budgets and bids, and launch Search and Performance Max campaigns, with your approval on every change.",
+      "homepage": "https://www.markifact.com/google-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "google-ads",
+        "ppc",
+        "search-ads",
+        "performance-max",
+        "keyword-planner",
+        "paid-search"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",

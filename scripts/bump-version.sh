@@ -25,6 +25,7 @@ new = "$NEW"
 pattern = re.compile(r'("version"\s*:\s*")\d+\.\d+\.\d+(")')
 for p in [
     "plugins/claude/markifact/.claude-plugin/plugin.json",
+    "plugins/claude/google-ads/.claude-plugin/plugin.json",
     ".claude-plugin/marketplace.json",
     ".cursor-plugin/plugin.json",
     ".openclaw-plugin/plugin.json",

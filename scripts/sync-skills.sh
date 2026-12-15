@@ -11,6 +11,7 @@
 #   skills/<name>/SKILL.md             (Claude Code  — model-invocable skills)
 #   agents/<name>.md                   (Claude Code  — sub-agents)
 #   plugins/claude/markifact/skills/  (Claude plugin, copy of skills/ only)
+#   plugins/claude/google-ads/skills/getting-started/ (Google Ads Claude plugin; its google-ads skill is hand-written)
 #   gemini/commands/markifact/*.toml   (Gemini CLI   — slash commands as TOML)
 #   plugins/codex/markifact/AGENTS.md  (Codex CLI    — single concatenated prompt)
 #   plugins/hermes/markifact/skills/   (Hermes Agent — portable Agent Plugins v1 skills)
@@ -29,7 +30,7 @@ if [[ "${1:-}" == "--check" ]]; then
   CHECK_MODE=1
 fi
 
-OUT_PATHS=(commands skills agents gemini/commands/markifact plugins/codex/markifact/AGENTS.md plugins/hermes/markifact/skills plugins/antigravity/markifact/skills plugins/claude/markifact/skills)
+OUT_PATHS=(commands skills agents gemini/commands/markifact plugins/codex/markifact/AGENTS.md plugins/hermes/markifact/skills plugins/antigravity/markifact/skills plugins/claude/markifact/skills plugins/claude/google-ads/skills/getting-started)
 
 # Capture pre-state for --check
 if [[ $CHECK_MODE -eq 1 ]]; then
@@ -43,7 +44,8 @@ rm -rf commands skills agents gemini/commands/markifact \
        plugins/antigravity/markifact/skills \
        plugins/claude/markifact/commands \
        plugins/claude/markifact/skills \
-       plugins/claude/markifact/agents
+       plugins/claude/markifact/agents \
+       plugins/claude/google-ads/skills/getting-started
 mkdir -p commands skills agents gemini/commands/markifact \
          plugins/hermes/markifact/skills \
          plugins/antigravity/markifact/skills
@@ -94,6 +96,11 @@ for f in plugins/claude/markifact/skills/*/SKILL.md; do
        {print}' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
 done
 echo "✓ Claude plugin        → plugins/claude/markifact/"
+
+# The Google Ads Claude plugin shares the getting-started skill; its own
+# google-ads skill lives only in plugins/claude/google-ads/skills/google-ads.
+cp -R plugins/claude/markifact/skills/getting-started plugins/claude/google-ads/skills/
+echo "✓ Google Ads plugin    → plugins/claude/google-ads/"
 
 # --- 4. Gemini CLI commands (TOML, from shared/commands/) ------------------
 for src in shared/commands/*.md; do
