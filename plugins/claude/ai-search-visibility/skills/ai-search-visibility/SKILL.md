@@ -33,7 +33,7 @@ Run `list_connections` to see which sources the user has, and start with what th
 ## Clarity
 
 - Citation reports need a verified AI Visibility domain in the Clarity project, and crawler reports need a CDN connected under Bot Activity. When a report comes back empty, say which of these is missing.
-- Topic insight reports are created in Clarity itself. List the topics first, and read only topics that have a completed report.
+- Topic insight reports are created in Clarity itself. List the topics first, and open the report of a topic only when it has a completed run.
 
 ## Recommendations
 

@@ -29,4 +29,4 @@ The first time Claude uses Markifact, it asks you to sign in to Markifact. Googl
 
 ## Disclosure
 
-This plugin only reads data. It changes nothing on your site or in your accounts.
+AI visibility reports look up answers, mentions and traffic. The Markifact server this plugin adds also has tools that create and change campaigns, ads and settings on the platforms you connect, and that send data to tools such as Google Sheets. Read and write operations are separate, and every write needs your confirmation first.

@@ -29,4 +29,4 @@ The first time Claude uses Markifact, it asks you to sign in to Markifact. Ad li
 
 ## Disclosure
 
-This plugin only reads public ad library data. It changes nothing in your ad accounts. Each search uses Markifact credits according to the number of ads returned.
+Ad library searches look up public ads. The Markifact server this plugin adds also has tools that create and change campaigns, ads and budgets on the ad platforms you connect, and that send data to tools such as Google Sheets. Read and write operations are separate, and every write needs your confirmation first. Each ad library search uses Markifact credits according to the number of ads returned.
