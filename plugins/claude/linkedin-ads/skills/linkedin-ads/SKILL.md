@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads
-description: Work with LinkedIn Ads (Campaign Manager) through Markifact. Use for LinkedIn Ads reports and demographics, account audits, lead gen forms and leads, audience sizing, and changes to campaign groups, campaigns, ads, budgets and bids.
+description: Work with LinkedIn Ads (Campaign Manager) through Markifact. Use for LinkedIn Ads reports and demographics, account audits, lead gen forms, audience sizing, and changes to campaign groups, campaigns, ads, budgets and bids.
 ---
 
 # LinkedIn Ads
@@ -40,5 +40,5 @@ Present findings as a short table with the numbers, then propose changes. Do not
 ## Ads and leads
 
 - Create ads with the format operation, such as `linkedin_ads_create_image_ad`, `linkedin_ads_create_video_ad`, `linkedin_ads_create_document_ad` or `linkedin_ads_create_ad_from_post`. Upload images and videos with `upload_media` first.
-- Build lead gen forms with `linkedin_ads_create_lead_form` and download leads with `linkedin_ads_retrieve_leads`.
+- Build lead gen forms with `linkedin_ads_create_lead_form` and update them with `linkedin_ads_update_lead_form`. Lead downloads are not available through Markifact; leads come from Campaign Manager.
 - Look up targeting facets and values with `linkedin_ads_search_targeting`.

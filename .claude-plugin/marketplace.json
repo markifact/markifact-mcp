@@ -395,6 +395,153 @@
       }
     },
     {
+      "name": "markifact-ad-library",
+      "source": "./plugins/claude/ad-library",
+      "version": "1.0.14",
+      "description": "Search the Meta Ad Library and other ad libraries in Claude. Markifact's Ad Library MCP finds competitors' ads on Facebook, Instagram, Google, TikTok and LinkedIn, pulls their copy, creatives and dates, and compares their messaging and offers. No ad account connection needed.",
+      "homepage": "https://www.markifact.com/meta-ads-library-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "ad-library",
+        "competitor-research",
+        "meta-ad-library",
+        "creative-research",
+        "paid-social"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-openai-ads",
+      "source": "./plugins/claude/openai-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on OpenAI Ads in Claude. Markifact's OpenAI Ads (ChatGPT ads) MCP builds campaigns, ad groups and ads, manages budgets, bids, audiences, pixels and product feeds, and pulls performance reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/openai-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "openai-ads",
+        "chatgpt-ads",
+        "ai-search-ads",
+        "ppc",
+        "product-feeds"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-seo",
+      "source": "./plugins/claude/seo",
+      "version": "1.0.14",
+      "description": "Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "seo",
+        "search-console",
+        "keyword-research",
+        "backlinks",
+        "technical-seo"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-ai-search-visibility",
+      "source": "./plugins/claude/ai-search-visibility",
+      "version": "1.0.14",
+      "description": "Measure and improve AI search visibility in Claude. Markifact's AI Search Visibility MCP checks how ChatGPT, Gemini, Perplexity, Claude and Google AI Mode answer about your brand, tracks AI citations and AI crawlers with Microsoft Clarity, and reports AI Overviews and AI Mode clicks from Search Console.",
+      "homepage": "https://www.markifact.com",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "ai-visibility",
+        "geo",
+        "aeo",
+        "ai-overviews",
+        "llm-seo"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-pinterest-ads",
+      "source": "./plugins/claude/pinterest-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on Pinterest Ads in Claude. Markifact's Pinterest Ads MCP builds campaigns, ad groups and image, video and carousel ads, manages budgets, keywords, audiences and promotions, and pulls reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/pinterest-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "pinterest-ads",
+        "paid-social",
+        "shopping-ads",
+        "promoted-pins",
+        "ecommerce"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-reddit-ads",
+      "source": "./plugins/claude/reddit-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on Reddit Ads in Claude. Markifact's Reddit Ads MCP builds campaigns, ad groups and image, video, carousel and text ads, targets communities, interests and keywords, manages budgets and audiences, and pulls reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/reddit-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "reddit-ads",
+        "paid-social",
+        "community-targeting",
+        "b2b-advertising",
+        "conversions-api"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-spotify-ads",
+      "source": "./plugins/claude/spotify-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on Spotify Ads in Claude. Markifact's Spotify Ads MCP builds campaigns, ad sets and audio, video, display and carousel ads, manages budgets, targeting and audiences, and pulls reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/spotify-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "spotify-ads",
+        "audio-ads",
+        "podcast-advertising",
+        "streaming-ads",
+        "video-ads"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",

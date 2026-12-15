@@ -14,7 +14,7 @@ Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms th
 
 - **New campaigns and ads:** image, video, carousel, document, text and spotlight ads, and ads from existing posts
 - **Changes:** budgets, bids, statuses, targeting and conversions
-- **Leads:** lead gen forms and lead downloads
+- **Lead gen forms:** create and update lead gen forms
 - **Reports:** spend, clicks, leads and conversions, with job title, function, seniority, industry and company size breakdowns
 - **Audits:** spend without leads, audience size, bids against LinkedIn's recommendations, ad fatigue
 

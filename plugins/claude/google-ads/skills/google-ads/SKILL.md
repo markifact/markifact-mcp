@@ -18,7 +18,6 @@ Use the Markifact tools for every Google Ads task. Follow the find, inspect, run
 - Use `gads_get_report` for performance data. Check metric and dimension names with `gads_list_report_fields` first.
 - Resolve the date range before running, and say which range you used.
 - For anything the report does not offer, use `gads_run_gaql_query`. Check current field names with `gads_search_gaql_resources`.
-- Performance Max channel spend comes from `gads_get_pmax_channel_split_report`.
 - Recent changes made in the account come from `gads_get_account_history`.
 
 ## Audits

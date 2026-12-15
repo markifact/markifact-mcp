@@ -1,0 +1,39 @@
+{
+  "name": "markifact-ai-search-visibility",
+  "displayName": "AI Search Visibility by Markifact",
+  "version": "1.0.14",
+  "description": "Measure and improve AI search visibility in Claude. Markifact's AI Search Visibility MCP checks how ChatGPT, Gemini, Perplexity, Claude and Google AI Mode answer about your brand, tracks AI citations and AI crawlers with Microsoft Clarity, and reports AI Overviews and AI Mode clicks from Search Console.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai search visibility",
+    "ai visibility",
+    "generative engine optimization",
+    "geo",
+    "answer engine optimization",
+    "aeo",
+    "llm seo",
+    "ai overviews",
+    "ai mode",
+    "chatgpt visibility",
+    "ai citations",
+    "brand mentions",
+    "microsoft clarity",
+    "ai crawlers",
+    "markifact",
+    "mcp",
+    "claude",
+    "ai visibility mcp",
+    "geo mcp"
+  ]
+}

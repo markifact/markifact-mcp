@@ -1,0 +1,33 @@
+{
+  "name": "markifact-pinterest-ads",
+  "displayName": "Pinterest Ads by Markifact",
+  "version": "1.0.14",
+  "description": "Create, manage and report on Pinterest Ads in Claude. Markifact's Pinterest Ads MCP builds campaigns, ad groups and image, video and carousel ads, manages budgets, keywords, audiences and promotions, and pulls reports. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/pinterest-ads-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "pinterest ads",
+    "pinterest ads manager",
+    "pinterest advertising",
+    "promoted pins",
+    "pinterest ads reporting",
+    "pinterest ads audit",
+    "shopping ads",
+    "paid social",
+    "markifact",
+    "mcp",
+    "claude",
+    "pinterest ads mcp",
+    "pinterest mcp"
+  ]
+}
