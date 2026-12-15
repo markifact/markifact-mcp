@@ -11,8 +11,7 @@
 #   skills/<name>/SKILL.md             (Claude Code  — model-invocable skills)
 #   agents/<name>.md                   (Claude Code  — sub-agents)
 #   plugins/claude/markifact/skills/  (Claude plugin, copy of skills/ only)
-#   plugins/claude/google-ads/skills/getting-started/ (Google Ads Claude plugin; its google-ads skill is hand-written)
-#   plugins/claude/meta-ads/skills/getting-started/   (Meta Ads Claude plugin; its meta-ads skill is hand-written)
+#   plugins/claude/<platform>/skills/getting-started/ (per-platform Claude plugins; each one's own skill is hand-written)
 #   gemini/commands/markifact/*.toml   (Gemini CLI   — slash commands as TOML)
 #   plugins/codex/markifact/AGENTS.md  (Codex CLI    — single concatenated prompt)
 #   plugins/hermes/markifact/skills/   (Hermes Agent — portable Agent Plugins v1 skills)
@@ -31,7 +30,11 @@ if [[ "${1:-}" == "--check" ]]; then
   CHECK_MODE=1
 fi
 
-OUT_PATHS=(commands skills agents gemini/commands/markifact plugins/codex/markifact/AGENTS.md plugins/hermes/markifact/skills plugins/antigravity/markifact/skills plugins/claude/markifact/skills plugins/claude/google-ads/skills/getting-started plugins/claude/meta-ads/skills/getting-started)
+# Per-platform Claude plugins: each carries a copy of getting-started next to its own skill.
+PLATFORM_PLUGINS=(google-ads meta-ads google-analytics google-search-console google-tag-manager)
+
+OUT_PATHS=(commands skills agents gemini/commands/markifact plugins/codex/markifact/AGENTS.md plugins/hermes/markifact/skills plugins/antigravity/markifact/skills plugins/claude/markifact/skills)
+for p in "${PLATFORM_PLUGINS[@]}"; do OUT_PATHS+=("plugins/claude/$p/skills/getting-started"); done
 
 # Capture pre-state for --check
 if [[ $CHECK_MODE -eq 1 ]]; then
@@ -45,9 +48,8 @@ rm -rf commands skills agents gemini/commands/markifact \
        plugins/antigravity/markifact/skills \
        plugins/claude/markifact/commands \
        plugins/claude/markifact/skills \
-       plugins/claude/markifact/agents \
-       plugins/claude/google-ads/skills/getting-started \
-       plugins/claude/meta-ads/skills/getting-started
+       plugins/claude/markifact/agents
+for p in "${PLATFORM_PLUGINS[@]}"; do rm -rf "plugins/claude/$p/skills/getting-started"; done
 mkdir -p commands skills agents gemini/commands/markifact \
          plugins/hermes/markifact/skills \
          plugins/antigravity/markifact/skills
@@ -99,13 +101,12 @@ for f in plugins/claude/markifact/skills/*/SKILL.md; do
 done
 echo "✓ Claude plugin        → plugins/claude/markifact/"
 
-# The Google Ads and Meta Ads Claude plugins share the getting-started skill;
-# their own google-ads and meta-ads skills live only in their plugin folders.
-for p in google-ads meta-ads; do
+# The per-platform Claude plugins share the getting-started skill; each one's
+# own skill (google-ads, meta-ads, ...) lives only in its plugin folder.
+for p in "${PLATFORM_PLUGINS[@]}"; do
   cp -R plugins/claude/markifact/skills/getting-started "plugins/claude/$p/skills/"
 done
-echo "✓ Google Ads plugin    → plugins/claude/google-ads/"
-echo "✓ Meta Ads plugin      → plugins/claude/meta-ads/"
+echo "✓ Platform plugins     → plugins/claude/{${PLATFORM_PLUGINS[*]}}/"
 
 # --- 4. Gemini CLI commands (TOML, from shared/commands/) ------------------
 for src in shared/commands/*.md; do

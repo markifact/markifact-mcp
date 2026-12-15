@@ -119,6 +119,69 @@
       }
     },
     {
+      "name": "markifact-google-analytics",
+      "source": "./plugins/claude/google-analytics",
+      "version": "1.0.14",
+      "description": "Run Google Analytics 4 from Claude: pull GA4 reports, funnels and real-time data, audit tracking, and manage key events, custom dimensions, audiences and property settings, with your approval on every change.",
+      "homepage": "https://www.markifact.com/google-analytics-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "google-analytics",
+        "ga4",
+        "analytics",
+        "conversion-tracking",
+        "web-analytics"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-search-console",
+      "source": "./plugins/claude/google-search-console",
+      "version": "1.0.14",
+      "description": "Run Google Search Console from Claude: pull search queries, pages, clicks and positions, inspect URLs for indexing issues, and manage sitemaps, with your approval on every change.",
+      "homepage": "https://www.markifact.com/google-search-console-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "google-search-console",
+        "seo",
+        "indexing",
+        "organic-search",
+        "sitemaps"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-tag-manager",
+      "source": "./plugins/claude/google-tag-manager",
+      "version": "1.0.14",
+      "description": "Run Google Tag Manager from Claude: audit containers, review tags, triggers and variables, build tracking changes in a workspace, preview and publish versions, with your approval on every change.",
+      "homepage": "https://www.markifact.com/google-tag-manager-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "google-tag-manager",
+        "gtm",
+        "tracking",
+        "tag-management",
+        "conversion-tracking"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",
