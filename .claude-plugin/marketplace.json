@@ -542,6 +542,48 @@
       }
     },
     {
+      "name": "markifact-facebook-ads",
+      "source": "./plugins/claude/facebook-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on Facebook Ads in Claude. Markifact's Facebook Ads MCP builds Facebook and Instagram campaigns, ad sets and ads, manages budgets, bids, audiences and creatives, and pulls Ads Manager reports with breakdowns. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/meta-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "facebook-ads",
+        "meta-ads",
+        "paid-social",
+        "instagram-ads",
+        "ads-manager"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-instagram",
+      "source": "./plugins/claude/instagram",
+      "version": "1.0.14",
+      "description": "Publish and report on Instagram in Claude. Markifact's Instagram MCP publishes posts, carousels, reels, trial reels and stories to Instagram Business and Creator accounts, and reports on views, reach, engagement, followers and audience demographics. Every post waits for your approval.",
+      "homepage": "https://www.markifact.com/instagram-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "instagram",
+        "instagram-reels",
+        "social-media",
+        "content-publishing",
+        "social-analytics"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",

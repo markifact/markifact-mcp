@@ -47,6 +47,8 @@ for p in [
     "plugins/claude/pinterest-ads/.claude-plugin/plugin.json",
     "plugins/claude/reddit-ads/.claude-plugin/plugin.json",
     "plugins/claude/spotify-ads/.claude-plugin/plugin.json",
+    "plugins/claude/facebook-ads/.claude-plugin/plugin.json",
+    "plugins/claude/instagram/.claude-plugin/plugin.json",
     ".claude-plugin/marketplace.json",
     ".cursor-plugin/plugin.json",
     ".openclaw-plugin/plugin.json",
