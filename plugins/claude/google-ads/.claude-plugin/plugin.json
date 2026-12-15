@@ -3,7 +3,7 @@
   "displayName": "Google Ads by Markifact",
   "version": "1.0.14",
   "icon": "./.claude-plugin/icon.png",
-  "description": "Run Google Ads from Claude: audit accounts, pull reports, find wasted spend, manage keywords, budgets and bids, and launch Search and Performance Max campaigns, with your approval on every change.",
+  "description": "Create, manage and report on Google Ads in Claude. Markifact's Google Ads MCP builds Search and Performance Max campaigns and responsive search ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval.",
   "author": {
     "name": "Markifact",
     "email": "contact@markifact.com",
@@ -26,6 +26,10 @@
     "negative keywords",
     "google ads audit",
     "google ads reporting",
-    "paid search"
+    "paid search",
+    "markifact",
+    "mcp",
+    "claude",
+    "google ads mcp"
   ]
 }

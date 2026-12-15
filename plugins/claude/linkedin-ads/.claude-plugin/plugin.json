@@ -1,0 +1,34 @@
+{
+  "name": "markifact-linkedin-ads",
+  "displayName": "LinkedIn Ads by Markifact",
+  "version": "1.0.14",
+  "description": "Create, manage and report on LinkedIn Ads in Claude. Markifact's LinkedIn Ads MCP builds campaigns, lead gen forms and image, video and document ads, manages budgets, bids and targeting, and reports by job title and company. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/linkedin-ads-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "linkedin ads",
+    "linkedin campaign manager",
+    "b2b advertising",
+    "lead gen forms",
+    "linkedin ads reporting",
+    "linkedin ads audit",
+    "sponsored content",
+    "account based marketing",
+    "linkedin insight tag",
+    "paid social",
+    "markifact",
+    "mcp",
+    "claude",
+    "linkedin ads mcp"
+  ]
+}

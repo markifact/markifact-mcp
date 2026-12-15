@@ -1,0 +1,34 @@
+{
+  "name": "markifact-tiktok-ads",
+  "displayName": "TikTok Ads by Markifact",
+  "version": "1.0.14",
+  "description": "Create, manage and report on TikTok Ads in Claude. Markifact's TikTok Ads MCP builds campaigns, ad groups and video and image ads, manages budgets, statuses and targeting, and pulls reports including GMV Max. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/tiktok-ads-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "tiktok ads",
+    "tiktok ads manager",
+    "tiktok ads reporting",
+    "tiktok ads audit",
+    "smart plus",
+    "gmv max",
+    "tiktok shop ads",
+    "spark ads",
+    "paid social",
+    "video ads",
+    "markifact",
+    "mcp",
+    "claude",
+    "tiktok ads mcp"
+  ]
+}

@@ -1,15 +1,21 @@
 # Google Analytics by Markifact
 
-Run Google Analytics 4 from Claude. Pull GA4 reports, funnels and real-time data, audit your tracking, and manage key events, custom dimensions, audiences and property settings, with your approval before any change.
+Report on and configure Google Analytics in Claude. Markifact's Google Analytics MCP pulls GA4 traffic, conversion, funnel and real-time reports, audits tracking, and manages key events, custom dimensions, audiences and property settings. Every change waits for your approval.
+
+Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server. This plugin focuses on Google Analytics.
+
+## What you can ask
+
+- "Which channels drove the most key events last month, compared with the month before?"
+- "Show the checkout funnel drop-off by device for the last 30 days"
+- "Mark the generate_lead event as a key event"
 
 ## What you can do
 
 - **Reports:** traffic, acquisition, engagement, conversions and revenue, by any GA4 dimension
+- **Changes:** key events, custom dimensions and metrics, audiences, data streams and property settings
 - **Funnels and real time:** step-by-step funnels with drop-off, and the last 30 minutes of activity
 - **Audits:** key events, unassigned traffic, custom definitions, data retention and Google Ads links
-- **Changes:** key events, custom dimensions and metrics, audiences, data streams and property settings
-
-The same Markifact server also covers Google Ads, Meta Ads and 50+ more platforms.
 
 ## What it adds
 

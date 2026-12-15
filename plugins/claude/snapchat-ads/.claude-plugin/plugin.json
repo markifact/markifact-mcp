@@ -1,0 +1,34 @@
+{
+  "name": "markifact-snapchat-ads",
+  "displayName": "Snapchat Ads by Markifact",
+  "version": "1.0.14",
+  "description": "Create, manage and report on Snapchat Ads in Claude. Markifact's Snapchat Ads MCP builds campaigns, ad squads and image, video, story and collection ads, manages budgets, audiences and lead forms, and pulls reports. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/snapchat-ads-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "snapchat ads",
+    "snap ads",
+    "snapchat ads manager",
+    "snapchat ads reporting",
+    "snapchat ads audit",
+    "snap pixel",
+    "story ads",
+    "collection ads",
+    "paid social",
+    "lead generation",
+    "markifact",
+    "mcp",
+    "claude",
+    "snapchat ads mcp"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "markifact-microsoft-ads",
+  "displayName": "Microsoft Ads by Markifact",
+  "version": "1.0.14",
+  "description": "Create, manage and report on Microsoft Ads in Claude. Markifact's Microsoft Ads (Bing Ads) MCP builds Search and Performance Max campaigns, imports from Google Ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/microsoft-ads-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "microsoft ads",
+    "bing ads",
+    "microsoft advertising",
+    "ppc",
+    "search ads",
+    "google ads import",
+    "performance max",
+    "negative keywords",
+    "microsoft ads audit",
+    "paid search",
+    "markifact",
+    "mcp",
+    "claude",
+    "microsoft ads mcp",
+    "bing ads mcp"
+  ]
+}

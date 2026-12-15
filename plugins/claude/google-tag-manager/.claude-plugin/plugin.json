@@ -2,7 +2,7 @@
   "name": "markifact-tag-manager",
   "displayName": "Google Tag Manager by Markifact",
   "version": "1.0.14",
-  "description": "Run Google Tag Manager from Claude: audit containers, review tags, triggers and variables, build tracking changes in a workspace, preview and publish versions, with your approval on every change.",
+  "description": "Audit, build and publish Google Tag Manager in Claude. Markifact's Google Tag Manager MCP reviews containers, creates and updates tags, triggers and variables, previews workspaces and publishes versions for web and server containers. Every change waits for your approval.",
   "author": {
     "name": "Markifact",
     "email": "contact@markifact.com",
@@ -25,6 +25,11 @@
     "tags",
     "triggers",
     "variables",
-    "gtm audit"
+    "gtm audit",
+    "markifact",
+    "mcp",
+    "claude",
+    "google tag manager mcp",
+    "gtm mcp"
   ]
 }

@@ -1,6 +1,14 @@
 # Markifact for Claude
 
-Run Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, GA4, Shopify, HubSpot and 50+ more platforms from Claude. 1000+ operations through Markifact's hosted MCP server, with your approval before any change.
+Create, manage and report on Google Ads, Meta Ads and 50+ platforms in Claude. Markifact MCP builds campaigns and ads, manages budgets, bids, keywords and audiences, and runs reports and audits across Google Ads, Meta Ads, GA4, TikTok Ads, LinkedIn Ads, Shopify and more. Every change waits for your approval.
+
+Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server, with 1,000+ operations for campaigns, ads and reporting.
+
+## What you can ask
+
+- "Compare spend and conversions across Google Ads and Meta Ads last month"
+- "Create a Meta Ads campaign and a Google Search campaign for our spring sale"
+- "Send last week's results to a Google Sheet"
 
 ## Works with
 

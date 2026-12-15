@@ -1,16 +1,22 @@
 # Google Ads by Markifact
 
-Run Google Ads from Claude. Audit accounts, pull reports, find wasted spend, manage keywords, budgets and bids, and launch Search and Performance Max campaigns, with your approval before any change.
+Create, manage and report on Google Ads in Claude. Markifact's Google Ads MCP builds Search and Performance Max campaigns and responsive search ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval.
+
+Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server. This plugin focuses on Google Ads.
+
+## What you can ask
+
+- "Create a Search campaign for emergency plumber London with a 50 GBP daily budget"
+- "Find search terms that spent over 100 USD last month without a conversion and add them as negatives"
+- "Which campaigns are limited by budget, and where would you move spend?"
 
 ## What you can do
 
+- **New campaigns and ads:** Search, Performance Max, Demand Gen and App campaigns, responsive search ads and assets
+- **Changes:** budgets, bids, statuses, keywords, negative keywords, ad schedules and locations
+- **Planning:** keyword ideas and search volumes from Keyword Planner
 - **Reports:** campaign, ad group, keyword, search term, asset and Performance Max reports for one account or many
 - **Audits:** wasted spend, search terms to add as negatives, budget-limited campaigns, account change history
-- **Changes:** budgets, bids, statuses, keywords, negative keywords, ad schedules and locations
-- **New campaigns and ads:** Search, Performance Max, Demand Gen and App campaigns, responsive search ads and assets
-- **Planning:** keyword ideas and search volumes from Keyword Planner
-
-The same Markifact server also covers Meta Ads, GA4 and 50+ more platforms.
 
 ## What it adds
 

@@ -15,7 +15,7 @@
       "name": "markifact",
       "source": "./plugins/claude/markifact",
       "version": "1.0.14",
-      "description": "Run Google Ads, Meta Ads, GA4, TikTok Ads, LinkedIn Ads, Shopify and 50+ more from Claude. Audit accounts, launch campaigns and pull reports, with your approval on every change.",
+      "description": "Create, manage and report on Google Ads, Meta Ads and 50+ platforms in Claude. Markifact MCP builds campaigns and ads, manages budgets, bids, keywords and audiences, and runs reports and audits across Google Ads, Meta Ads, GA4, TikTok Ads, LinkedIn Ads, Shopify and more. Every change waits for your approval.",
       "homepage": "https://www.markifact.com",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
@@ -79,7 +79,7 @@
       "name": "markifact-google-ads",
       "source": "./plugins/claude/google-ads",
       "version": "1.0.14",
-      "description": "Run Google Ads from Claude: audit accounts, pull reports, find wasted spend, manage keywords, budgets and bids, and launch Search and Performance Max campaigns, with your approval on every change.",
+      "description": "Create, manage and report on Google Ads in Claude. Markifact's Google Ads MCP builds Search and Performance Max campaigns and responsive search ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval.",
       "homepage": "https://www.markifact.com/google-ads-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
@@ -101,7 +101,7 @@
       "name": "markifact-meta-ads",
       "source": "./plugins/claude/meta-ads",
       "version": "1.0.14",
-      "description": "Run Meta Ads from Claude: audit Facebook and Instagram ad accounts, pull reports with breakdowns, manage campaigns, ad sets, ads, budgets and audiences, and launch new ads, with your approval on every change.",
+      "description": "Create, manage and report on Meta Ads in Claude. Markifact's Meta Ads MCP builds Facebook and Instagram campaigns, ad sets and ads, manages budgets, bids, audiences and creatives, and pulls reports with breakdowns. Every change waits for your approval.",
       "homepage": "https://www.markifact.com/meta-ads-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
@@ -122,7 +122,7 @@
       "name": "markifact-google-analytics",
       "source": "./plugins/claude/google-analytics",
       "version": "1.0.14",
-      "description": "Run Google Analytics 4 from Claude: pull GA4 reports, funnels and real-time data, audit tracking, and manage key events, custom dimensions, audiences and property settings, with your approval on every change.",
+      "description": "Report on and configure Google Analytics in Claude. Markifact's Google Analytics MCP pulls GA4 traffic, conversion, funnel and real-time reports, audits tracking, and manages key events, custom dimensions, audiences and property settings. Every change waits for your approval.",
       "homepage": "https://www.markifact.com/google-analytics-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
@@ -143,7 +143,7 @@
       "name": "markifact-search-console",
       "source": "./plugins/claude/google-search-console",
       "version": "1.0.14",
-      "description": "Run Google Search Console from Claude: pull search queries, pages, clicks and positions, inspect URLs for indexing issues, and manage sitemaps, with your approval on every change.",
+      "description": "Track rankings, clicks and indexing in Claude. Markifact's Google Search Console MCP pulls queries, pages, clicks and positions, including AI Overviews and AI Mode results, inspects URLs for indexing issues and manages sitemaps. Every change waits for your approval.",
       "homepage": "https://www.markifact.com/google-search-console-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
@@ -164,7 +164,7 @@
       "name": "markifact-tag-manager",
       "source": "./plugins/claude/google-tag-manager",
       "version": "1.0.14",
-      "description": "Run Google Tag Manager from Claude: audit containers, review tags, triggers and variables, build tracking changes in a workspace, preview and publish versions, with your approval on every change.",
+      "description": "Audit, build and publish Google Tag Manager in Claude. Markifact's Google Tag Manager MCP reviews containers, creates and updates tags, triggers and variables, previews workspaces and publishes versions for web and server containers. Every change waits for your approval.",
       "homepage": "https://www.markifact.com/google-tag-manager-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
@@ -175,6 +175,195 @@
         "tracking",
         "tag-management",
         "conversion-tracking"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-linkedin-ads",
+      "source": "./plugins/claude/linkedin-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on LinkedIn Ads in Claude. Markifact's LinkedIn Ads MCP builds campaigns, lead gen forms and image, video and document ads, manages budgets, bids and targeting, and reports by job title and company. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/linkedin-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "linkedin-ads",
+        "b2b-advertising",
+        "lead-gen",
+        "paid-social",
+        "campaign-manager"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-tiktok-ads",
+      "source": "./plugins/claude/tiktok-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on TikTok Ads in Claude. Markifact's TikTok Ads MCP builds campaigns, ad groups and video and image ads, manages budgets, statuses and targeting, and pulls reports including GMV Max. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/tiktok-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "tiktok-ads",
+        "paid-social",
+        "video-ads",
+        "tiktok-shop",
+        "smart-plus"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-microsoft-ads",
+      "source": "./plugins/claude/microsoft-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on Microsoft Ads in Claude. Markifact's Microsoft Ads (Bing Ads) MCP builds Search and Performance Max campaigns, imports from Google Ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/microsoft-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "microsoft-ads",
+        "bing-ads",
+        "ppc",
+        "paid-search",
+        "performance-max"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-x-ads",
+      "source": "./plugins/claude/x-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on X Ads in Claude. Markifact's X Ads (Twitter Ads) MCP builds campaigns, ad groups and text, image, video and carousel ads, manages budgets, targeting and audiences, and pulls reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/x-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "x-ads",
+        "twitter-ads",
+        "paid-social",
+        "promoted-posts",
+        "audiences"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-dv360",
+      "source": "./plugins/claude/dv360",
+      "version": "1.0.14",
+      "description": "Create, manage and report on DV360 in Claude. Markifact's Display & Video 360 MCP builds campaigns, insertion orders and line items, manages budgets, pacing, targeting, channels and keyword lists, and pulls reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/display-video-360-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "dv360",
+        "programmatic",
+        "display-ads",
+        "video-ads",
+        "google-marketing-platform"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-snapchat-ads",
+      "source": "./plugins/claude/snapchat-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on Snapchat Ads in Claude. Markifact's Snapchat Ads MCP builds campaigns, ad squads and image, video, story and collection ads, manages budgets, audiences and lead forms, and pulls reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/snapchat-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "snapchat-ads",
+        "snap-ads",
+        "paid-social",
+        "video-ads",
+        "audiences"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-amazon-ads",
+      "source": "./plugins/claude/amazon-ads",
+      "version": "1.0.14",
+      "description": "Create, manage and report on Amazon Ads in Claude. Markifact's Amazon Ads MCP builds Sponsored Products, Brands and Display campaigns, manages budgets, bids, keywords and targets, and runs ACoS and search term reports. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/amazon-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "amazon-ads",
+        "sponsored-products",
+        "amazon-ppc",
+        "retail-media",
+        "ecommerce"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-business-profile",
+      "source": "./plugins/claude/google-business-profile",
+      "version": "1.0.14",
+      "description": "Manage reviews, posts and profiles in Claude. Markifact's Google Business Profile MCP replies to reviews, publishes posts and photos, updates hours and business details, and reports on calls, directions and views per location. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/google-business-profile-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "google-business-profile",
+        "local-seo",
+        "reviews",
+        "google-maps",
+        "multi-location"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-merchant-center",
+      "source": "./plugins/claude/google-merchant-center",
+      "version": "1.0.14",
+      "description": "Fix, manage and report on Merchant Center in Claude. Markifact's Google Merchant Center MCP finds disapproved products, updates products, promotions and shipping, and reports on product performance, price benchmarks and best sellers. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/google-merchant-center-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "google-merchant-center",
+        "google-shopping",
+        "product-feed",
+        "ecommerce",
+        "shopping-ads"
       ],
       "author": {
         "name": "Markifact",

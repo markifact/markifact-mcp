@@ -1,15 +1,21 @@
 # Google Tag Manager by Markifact
 
-Run Google Tag Manager from Claude. Audit containers, review tags, triggers and variables, build tracking changes in a workspace, then preview and publish versions, with your approval before any change.
+Audit, build and publish Google Tag Manager in Claude. Markifact's Google Tag Manager MCP reviews containers, creates and updates tags, triggers and variables, previews workspaces and publishes versions for web and server containers. Every change waits for your approval.
+
+Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server. This plugin focuses on Google Tag Manager.
+
+## What you can ask
+
+- "Audit the live container for paused, duplicate or untriggered tags"
+- "Add a GA4 event tag for form submissions in a new workspace and preview it"
+- "Publish the workspace after I review the changes"
 
 ## What you can do
 
-- **Audits:** live version, paused and duplicate tags, unused triggers and variables, consent settings
 - **Changes:** tags, triggers, variables, folders, templates and server-side clients and transformations
 - **Releases:** workspaces, preview, versions and publishing
 - **Containers:** web and server containers, environments and destinations
-
-The same Markifact server also covers Google Ads, Meta Ads and 50+ more platforms.
+- **Audits:** live version, paused and duplicate tags, unused triggers and variables, consent settings
 
 ## What it adds
 

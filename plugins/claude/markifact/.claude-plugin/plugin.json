@@ -3,7 +3,7 @@
   "displayName": "Markifact",
   "version": "1.0.14",
   "icon": "./.claude-plugin/icon.png",
-  "description": "Run Google Ads, Meta Ads, GA4, TikTok Ads, LinkedIn Ads, Shopify and 50+ more from Claude. Audit accounts, launch campaigns and pull reports, with your approval on every change.",
+  "description": "Create, manage and report on Google Ads, Meta Ads and 50+ platforms in Claude. Markifact MCP builds campaigns and ads, manages budgets, bids, keywords and audiences, and runs reports and audits across Google Ads, Meta Ads, GA4, TikTok Ads, LinkedIn Ads, Shopify and more. Every change waits for your approval.",
   "author": {
     "name": "Markifact",
     "email": "contact@markifact.com",
@@ -64,6 +64,12 @@
     "sharepoint",
     "ppc",
     "paid social",
-    "marketing analytics"
+    "marketing analytics",
+    "markifact",
+    "mcp",
+    "claude",
+    "markifact mcp",
+    "marketing mcp",
+    "ads mcp"
   ]
 }

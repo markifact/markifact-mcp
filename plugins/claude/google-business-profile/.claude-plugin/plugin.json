@@ -1,0 +1,34 @@
+{
+  "name": "markifact-business-profile",
+  "displayName": "Google Business Profile by Markifact",
+  "version": "1.0.14",
+  "description": "Manage reviews, posts and profiles in Claude. Markifact's Google Business Profile MCP replies to reviews, publishes posts and photos, updates hours and business details, and reports on calls, directions and views per location. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/google-business-profile-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "google business profile",
+    "google my business",
+    "local seo",
+    "google reviews",
+    "review replies",
+    "google posts",
+    "business hours",
+    "multi-location",
+    "local search",
+    "google maps",
+    "markifact",
+    "mcp",
+    "claude",
+    "google business profile mcp"
+  ]
+}

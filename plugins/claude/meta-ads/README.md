@@ -1,16 +1,22 @@
 # Meta Ads by Markifact
 
-Run Meta Ads from Claude. Audit Facebook and Instagram ad accounts, pull reports with breakdowns, manage campaigns, ad sets, ads, budgets and audiences, and launch new ads, with your approval before any change.
+Create, manage and report on Meta Ads in Claude. Markifact's Meta Ads MCP builds Facebook and Instagram campaigns, ad sets and ads, manages budgets, bids, audiences and creatives, and pulls reports with breakdowns. Every change waits for your approval.
+
+Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server. This plugin focuses on Meta Ads.
+
+## What you can ask
+
+- "Launch a sales campaign with three image ads from these files and a 40 USD daily budget"
+- "Pause every ad with frequency above 4 and CTR below 0.8% in the last 14 days"
+- "Show ROAS by age and placement for last month"
 
 ## What you can do
 
+- **New campaigns and ads:** campaigns, ad sets, and image, video, carousel, catalog and flexible ads
+- **Changes:** budgets, bids, statuses, schedules, placements, locations and audiences
+- **Audiences and leads:** custom and lookalike audiences, lead forms and lead downloads
 - **Reports:** account, campaign, ad set and ad reports with age, gender, placement, country and device breakdowns
 - **Audits:** wasted spend, creative fatigue, frequency, budget pacing and account change history
-- **Changes:** budgets, bids, statuses, schedules, placements, locations and audiences
-- **New campaigns and ads:** campaigns, ad sets, and image, video, carousel, catalog and flexible ads
-- **Audiences and leads:** custom and lookalike audiences, lead forms and lead downloads
-
-The same Markifact server also covers Google Ads, GA4 and 50+ more platforms.
 
 ## What it adds
 

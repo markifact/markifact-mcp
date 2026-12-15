@@ -2,7 +2,7 @@
   "name": "markifact-search-console",
   "displayName": "Google Search Console by Markifact",
   "version": "1.0.14",
-  "description": "Run Google Search Console from Claude: pull search queries, pages, clicks and positions, inspect URLs for indexing issues, and manage sitemaps, with your approval on every change.",
+  "description": "Track rankings, clicks and indexing in Claude. Markifact's Google Search Console MCP pulls queries, pages, clicks and positions, including AI Overviews and AI Mode results, inspects URLs for indexing issues and manages sitemaps. Every change waits for your approval.",
   "author": {
     "name": "Markifact",
     "email": "contact@markifact.com",
@@ -25,6 +25,11 @@
     "sitemaps",
     "organic search",
     "seo reporting",
-    "ai overviews"
+    "ai overviews",
+    "markifact",
+    "mcp",
+    "claude",
+    "google search console mcp",
+    "search console mcp"
   ]
 }

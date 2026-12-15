@@ -1,0 +1,34 @@
+{
+  "name": "markifact-amazon-ads",
+  "displayName": "Amazon Ads by Markifact",
+  "version": "1.0.14",
+  "description": "Create, manage and report on Amazon Ads in Claude. Markifact's Amazon Ads MCP builds Sponsored Products, Brands and Display campaigns, manages budgets, bids, keywords and targets, and runs ACoS and search term reports. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/amazon-ads-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "amazon ads",
+    "amazon advertising",
+    "sponsored products",
+    "sponsored brands",
+    "sponsored display",
+    "acos",
+    "amazon ppc",
+    "amazon ads reporting",
+    "amazon ads audit",
+    "retail media",
+    "markifact",
+    "mcp",
+    "claude",
+    "amazon ads mcp"
+  ]
+}

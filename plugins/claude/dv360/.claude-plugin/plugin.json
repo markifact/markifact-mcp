@@ -1,0 +1,35 @@
+{
+  "name": "markifact-dv360",
+  "displayName": "Display & Video 360 by Markifact",
+  "version": "1.0.14",
+  "description": "Create, manage and report on DV360 in Claude. Markifact's Display & Video 360 MCP builds campaigns, insertion orders and line items, manages budgets, pacing, targeting, channels and keyword lists, and pulls reports. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/display-video-360-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "dv360",
+    "display & video 360",
+    "display and video 360",
+    "programmatic",
+    "line items",
+    "insertion orders",
+    "dv360 reporting",
+    "dv360 audit",
+    "programmatic advertising",
+    "google marketing platform",
+    "markifact",
+    "mcp",
+    "claude",
+    "dv360 mcp",
+    "display & video 360 mcp"
+  ]
+}

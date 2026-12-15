@@ -2,7 +2,7 @@
   "name": "markifact-google-analytics",
   "displayName": "Google Analytics by Markifact",
   "version": "1.0.14",
-  "description": "Run Google Analytics 4 from Claude: pull GA4 reports, funnels and real-time data, audit tracking, and manage key events, custom dimensions, audiences and property settings, with your approval on every change.",
+  "description": "Report on and configure Google Analytics in Claude. Markifact's Google Analytics MCP pulls GA4 traffic, conversion, funnel and real-time reports, audits tracking, and manages key events, custom dimensions, audiences and property settings. Every change waits for your approval.",
   "author": {
     "name": "Markifact",
     "email": "contact@markifact.com",
@@ -25,6 +25,11 @@
     "funnels",
     "custom dimensions",
     "audiences",
-    "web analytics"
+    "web analytics",
+    "markifact",
+    "mcp",
+    "claude",
+    "google analytics mcp",
+    "ga4 mcp"
   ]
 }

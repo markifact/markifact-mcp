@@ -1,6 +1,14 @@
 # Google Search Console by Markifact
 
-Run Google Search Console from Claude. Pull search queries, pages, clicks and positions, see results from AI Overviews and AI Mode, inspect URLs for indexing issues, and manage sitemaps, with your approval before any change.
+Track rankings, clicks and indexing in Claude. Markifact's Google Search Console MCP pulls queries, pages, clicks and positions, including AI Overviews and AI Mode results, inspects URLs for indexing issues and manages sitemaps. Every change waits for your approval.
+
+Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server. This plugin focuses on Google Search Console.
+
+## What you can ask
+
+- "Which queries rank between 5 and 15 with high impressions and low CTR?"
+- "How many clicks did we get from AI Overviews and AI Mode last month?"
+- "Check whether the pricing page is indexed and when it was last crawled"
 
 ## What you can do
 
@@ -8,8 +16,6 @@ Run Google Search Console from Claude. Pull search queries, pages, clicks and po
 - **AI search:** clicks and impressions from AI Overviews and AI Mode
 - **Indexing:** inspect any URL for coverage, canonical and last crawl
 - **Sitemaps:** list, submit and remove sitemaps
-
-The same Markifact server also covers Google Ads, Meta Ads and 50+ more platforms.
 
 ## What it adds
 

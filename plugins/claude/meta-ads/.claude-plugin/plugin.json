@@ -2,7 +2,7 @@
   "name": "markifact-meta-ads",
   "displayName": "Meta Ads by Markifact",
   "version": "1.0.14",
-  "description": "Run Meta Ads from Claude: audit Facebook and Instagram ad accounts, pull reports with breakdowns, manage campaigns, ad sets, ads, budgets and audiences, and launch new ads, with your approval on every change.",
+  "description": "Create, manage and report on Meta Ads in Claude. Markifact's Meta Ads MCP builds Facebook and Instagram campaigns, ad sets and ads, manages budgets, bids, audiences and creatives, and pulls reports with breakdowns. Every change waits for your approval.",
   "author": {
     "name": "Markifact",
     "email": "contact@markifact.com",
@@ -25,6 +25,11 @@
     "creative fatigue",
     "custom audiences",
     "lookalike audiences",
-    "lead ads"
+    "lead ads",
+    "markifact",
+    "mcp",
+    "claude",
+    "meta ads mcp",
+    "facebook ads mcp"
   ]
 }
