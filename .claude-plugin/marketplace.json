@@ -98,6 +98,27 @@
       }
     },
     {
+      "name": "markifact-meta-ads",
+      "source": "./plugins/claude/meta-ads",
+      "version": "1.0.14",
+      "description": "Run Meta Ads from Claude: audit Facebook and Instagram ad accounts, pull reports with breakdowns, manage campaigns, ad sets, ads, budgets and audiences, and launch new ads, with your approval on every change.",
+      "homepage": "https://www.markifact.com/meta-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "meta-ads",
+        "facebook-ads",
+        "instagram-ads",
+        "paid-social",
+        "lead-ads"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",

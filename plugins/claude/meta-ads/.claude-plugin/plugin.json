@@ -1,0 +1,30 @@
+{
+  "name": "markifact-meta-ads",
+  "displayName": "Meta Ads by Markifact",
+  "version": "1.0.14",
+  "description": "Run Meta Ads from Claude: audit Facebook and Instagram ad accounts, pull reports with breakdowns, manage campaigns, ad sets, ads, budgets and audiences, and launch new ads, with your approval on every change.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/meta-ads-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "meta ads",
+    "facebook ads",
+    "instagram ads",
+    "paid social",
+    "meta ads audit",
+    "meta ads reporting",
+    "creative fatigue",
+    "custom audiences",
+    "lookalike audiences",
+    "lead ads"
+  ]
+}
