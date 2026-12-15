@@ -80,7 +80,7 @@
       "source": "./plugins/claude/ads",
       "version": "1.0.14",
       "description": "Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads and 50+ platforms in Claude. One ads MCP in place of a separate Google Ads MCP, Meta Ads MCP and TikTok Ads MCP: Markifact builds campaigns and ads, manages budgets, bids, keywords and audiences, and runs PPC and paid social reports and audits across all of them. Every change waits for your approval.",
-      "homepage": "https://www.markifact.com/mcp",
+      "homepage": "https://www.markifact.com",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
       "category": "marketing",
