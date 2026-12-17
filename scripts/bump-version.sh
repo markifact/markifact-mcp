@@ -50,7 +50,7 @@ for p in [
     "plugins/claude/facebook-ads/.claude-plugin/plugin.json",
     "plugins/claude/instagram/.claude-plugin/plugin.json",
     "plugins/claude/linkedin/.claude-plugin/plugin.json",
-    "plugins/claude/youtube/.claude-plugin/plugin.json",
+    "plugins/claude/youtube-analytics/.claude-plugin/plugin.json",
     "plugins/claude/tiktok/.claude-plugin/plugin.json",
     "plugins/claude/facebook/.claude-plugin/plugin.json",
     "plugins/claude/pinterest/.claude-plugin/plugin.json",

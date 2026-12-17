@@ -1,6 +1,6 @@
-# YouTube by Markifact
+# YouTube Analytics by Markifact
 
-Report on your YouTube channel in Claude. Markifact's YouTube MCP pulls YouTube Analytics for your channel: views, watch time, average view duration, subscribers, likes, comments and shares by video, day, country, device, traffic source and search term, and reads public details for any video. It never changes your channel.
+Report on your YouTube channel in Claude. Markifact's YouTube Analytics MCP pulls reports for your channel: views, watch time, average view duration, subscribers, likes, comments and shares by video, day, country, device, traffic source and search term, and reads public details for any video. It never changes your channel.
 
 Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server. This plugin focuses on YouTube channel analytics.
 
@@ -20,7 +20,7 @@ Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms th
 ## What it adds
 
 - The Markifact MCP server, hosted by Markifact.
-- A `youtube` skill: which YouTube reports work together and how to review a channel.
+- A `youtube-analytics` skill: which YouTube reports work together and how to review a channel.
 - A `getting-started` skill: how to find, inspect and run operations, pick connections and accounts, and work with files.
 
 ## How it works

@@ -606,10 +606,10 @@
       }
     },
     {
-      "name": "markifact-youtube",
-      "source": "./plugins/claude/youtube",
+      "name": "markifact-youtube-analytics",
+      "source": "./plugins/claude/youtube-analytics",
       "version": "1.0.14",
-      "description": "Report on your YouTube channel in Claude. Markifact's YouTube MCP pulls YouTube Analytics for your channel: views, watch time, average view duration, subscribers, likes, comments and shares by video, day, country, device, traffic source and search term, and reads public details for any video. It never changes your channel.",
+      "description": "Report on your YouTube channel in Claude. Markifact's YouTube Analytics MCP pulls reports for your channel: views, watch time, average view duration, subscribers, likes, comments and shares by video, day, country, device, traffic source and search term, and reads public details for any video. It never changes your channel.",
       "homepage": "https://www.markifact.com/youtube-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",

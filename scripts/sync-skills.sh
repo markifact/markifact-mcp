@@ -31,7 +31,7 @@ if [[ "${1:-}" == "--check" ]]; then
 fi
 
 # Per-platform Claude plugins: each carries a copy of getting-started next to its own skill.
-PLATFORM_PLUGINS=(ads google-ads meta-ads google-analytics google-search-console google-tag-manager linkedin-ads tiktok-ads microsoft-ads x-ads dv360 snapchat-ads amazon-ads google-business-profile google-merchant-center ad-library openai-ads seo ai-search-visibility pinterest-ads reddit-ads spotify-ads facebook-ads instagram linkedin youtube tiktok facebook pinterest social-media keyword-research ga4-audit)
+PLATFORM_PLUGINS=(ads google-ads meta-ads google-analytics google-search-console google-tag-manager linkedin-ads tiktok-ads microsoft-ads x-ads dv360 snapchat-ads amazon-ads google-business-profile google-merchant-center ad-library openai-ads seo ai-search-visibility pinterest-ads reddit-ads spotify-ads facebook-ads instagram linkedin youtube-analytics tiktok facebook pinterest social-media keyword-research ga4-audit)
 
 OUT_PATHS=(commands skills agents gemini/commands/markifact plugins/codex/markifact/AGENTS.md plugins/hermes/markifact/skills plugins/antigravity/markifact/skills plugins/claude/markifact/skills)
 for p in "${PLATFORM_PLUGINS[@]}"; do OUT_PATHS+=("plugins/claude/$p/skills/getting-started"); done

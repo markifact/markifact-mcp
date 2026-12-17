@@ -1,8 +1,8 @@
 {
-  "name": "markifact-youtube",
-  "displayName": "YouTube by Markifact",
+  "name": "markifact-youtube-analytics",
+  "displayName": "YouTube Analytics by Markifact",
   "version": "1.0.14",
-  "description": "Report on your YouTube channel in Claude. Markifact's YouTube MCP pulls YouTube Analytics for your channel: views, watch time, average view duration, subscribers, likes, comments and shares by video, day, country, device, traffic source and search term, and reads public details for any video. It never changes your channel.",
+  "description": "Report on your YouTube channel in Claude. Markifact's YouTube Analytics MCP pulls reports for your channel: views, watch time, average view duration, subscribers, likes, comments and shares by video, day, country, device, traffic source and search term, and reads public details for any video. It never changes your channel.",
   "author": {
     "name": "Markifact",
     "email": "contact@markifact.com",
@@ -29,6 +29,6 @@
     "markifact",
     "mcp",
     "claude",
-    "youtube mcp"
+    "youtube analytics mcp"
   ]
 }

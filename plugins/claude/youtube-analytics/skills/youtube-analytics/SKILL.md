@@ -1,11 +1,11 @@
 ---
-name: youtube
+name: youtube-analytics
 description: Report on a YouTube channel through Markifact. Use for YouTube Analytics reports on views, watch time, subscribers and engagement, broken down by video, date, country, traffic source, search term, device or audience, and for public details of any YouTube video.
 ---
 
-# YouTube
+# YouTube Analytics
 
-Use the Markifact tools for every YouTube task. Follow the find, inspect, run flow from the `getting-started` skill: find the operation with `find_operations`, read its inputs with `get_operation_inputs`, then run it. Never guess an operation ID, field name or metric name.
+Use the Markifact tools for every YouTube Analytics task. Follow the find, inspect, run flow from the `getting-started` skill: find the operation with `find_operations`, read its inputs with `get_operation_inputs`, then run it. Never guess an operation ID, field name or metric name.
 
 This plugin reads analytics only. It cannot upload, edit or delete videos.
 
