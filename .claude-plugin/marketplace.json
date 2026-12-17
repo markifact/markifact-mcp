@@ -585,6 +585,153 @@
       }
     },
     {
+      "name": "markifact-linkedin",
+      "source": "./plugins/claude/linkedin",
+      "version": "1.0.14",
+      "description": "Publish and report on LinkedIn in Claude. Markifact's LinkedIn MCP publishes posts as you or your Company Page, comments and replies, and reports on Company Page followers, page views and post engagement and on your own profile's impressions and followers. Every post waits for your approval.",
+      "homepage": "https://www.markifact.com/linkedin-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "linkedin",
+        "social-media",
+        "content-publishing",
+        "social-analytics",
+        "b2b"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-youtube",
+      "source": "./plugins/claude/youtube",
+      "version": "1.0.14",
+      "description": "Report on your YouTube channel in Claude. Markifact's YouTube MCP pulls YouTube Analytics for your channel: views, watch time, average view duration, subscribers, likes, comments and shares by video, day, country, device, traffic source and search term, and reads public details for any video. It never changes your channel.",
+      "homepage": "https://www.markifact.com/youtube-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "youtube",
+        "video-analytics",
+        "social-media",
+        "content-performance",
+        "social-analytics"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-tiktok",
+      "source": "./plugins/claude/tiktok",
+      "version": "1.0.14",
+      "description": "Publish and report on TikTok in Claude. Markifact's TikTok MCP posts videos and photo posts to your TikTok account or sends them to your TikTok inbox as drafts, and reports on views, reach, watch time, followers, profile views and audience. Every post waits for your approval.",
+      "homepage": "https://www.markifact.com/tiktok-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "tiktok",
+        "social-media",
+        "content-publishing",
+        "social-analytics",
+        "short-video"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-facebook",
+      "source": "./plugins/claude/facebook",
+      "version": "1.0.14",
+      "description": "Publish and report on Facebook Pages in Claude. Markifact's Facebook MCP publishes text, link, photo, video, reel and story posts to your Pages, schedules, edits and deletes them, and reports on Page reach, engagement, followers and post performance. Every post waits for your approval.",
+      "homepage": "https://www.markifact.com/facebook-pages-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "facebook",
+        "facebook-pages",
+        "social-media",
+        "content-publishing",
+        "social-analytics"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-pinterest",
+      "source": "./plugins/claude/pinterest",
+      "version": "1.0.14",
+      "description": "Publish and report on Pinterest in Claude. Markifact's Pinterest MCP publishes image, carousel and video pins, saves pins, manages boards and board sections, and reports on impressions, saves, pin clicks and outbound clicks for your account and each pin. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/pinterest-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "pinterest",
+        "social-media",
+        "content-publishing",
+        "social-analytics",
+        "pins"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-social-media",
+      "source": "./plugins/claude/social-media",
+      "version": "1.0.14",
+      "description": "Publish and report across social media in Claude. Markifact's Social Media MCP posts to Instagram, Facebook Pages, TikTok, Pinterest and LinkedIn, and compares reach, engagement, followers and top content across them and YouTube. Every post waits for your approval.",
+      "homepage": "https://www.markifact.com",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "social-media",
+        "content-publishing",
+        "social-analytics",
+        "cross-posting",
+        "instagram"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-keyword-research",
+      "source": "./plugins/claude/keyword-research",
+      "version": "1.0.14",
+      "description": "Research keywords in Claude. Markifact's Keyword Research MCP pulls search volume, CPC, difficulty, intent and keyword ideas from Google Ads Keyword Planner, Microsoft Ads, Semrush, Ahrefs or DataForSEO, adds Google Trends and live search results, and finds the keywords competitors rank and bid on.",
+      "homepage": "https://www.markifact.com",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "keyword-research",
+        "seo",
+        "ppc",
+        "search-volume",
+        "competitor-analysis"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",

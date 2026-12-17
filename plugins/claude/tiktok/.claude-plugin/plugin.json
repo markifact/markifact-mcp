@@ -1,0 +1,33 @@
+{
+  "name": "markifact-tiktok",
+  "displayName": "TikTok by Markifact",
+  "version": "1.0.14",
+  "description": "Publish and report on TikTok in Claude. Markifact's TikTok MCP posts videos and photo posts to your TikTok account or sends them to your TikTok inbox as drafts, and reports on views, reach, watch time, followers, profile views and audience. Every post waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/tiktok-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "tiktok",
+    "tiktok analytics",
+    "tiktok posting",
+    "tiktok publishing",
+    "tiktok photo posts",
+    "tiktok followers",
+    "tiktok audience",
+    "content performance",
+    "social media reporting",
+    "markifact",
+    "mcp",
+    "claude",
+    "tiktok mcp"
+  ]
+}

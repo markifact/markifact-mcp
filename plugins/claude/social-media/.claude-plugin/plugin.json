@@ -1,0 +1,36 @@
+{
+  "name": "markifact-social-media",
+  "displayName": "Social Media by Markifact",
+  "version": "1.0.14",
+  "description": "Publish and report across social media in Claude. Markifact's Social Media MCP posts to Instagram, Facebook Pages, TikTok, Pinterest and LinkedIn, and compares reach, engagement, followers and top content across them and YouTube. Every post waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "social media management",
+    "social media reporting",
+    "social media analytics",
+    "cross posting",
+    "content publishing",
+    "instagram",
+    "facebook pages",
+    "tiktok",
+    "pinterest",
+    "linkedin",
+    "youtube",
+    "markifact",
+    "mcp",
+    "claude",
+    "social media mcp"
+  ]
+}

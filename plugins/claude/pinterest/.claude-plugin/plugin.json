@@ -1,0 +1,34 @@
+{
+  "name": "markifact-pinterest",
+  "displayName": "Pinterest by Markifact",
+  "version": "1.0.14",
+  "description": "Publish and report on Pinterest in Claude. Markifact's Pinterest MCP publishes image, carousel and video pins, saves pins, manages boards and board sections, and reports on impressions, saves, pin clicks and outbound clicks for your account and each pin. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/pinterest-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "pinterest",
+    "pinterest analytics",
+    "pinterest pins",
+    "pinterest publishing",
+    "pinterest boards",
+    "pin scheduling",
+    "pinterest marketing",
+    "outbound clicks",
+    "content performance",
+    "social media reporting",
+    "markifact",
+    "mcp",
+    "claude",
+    "pinterest mcp"
+  ]
+}

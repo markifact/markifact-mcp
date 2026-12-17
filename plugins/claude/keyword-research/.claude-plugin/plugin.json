@@ -1,0 +1,37 @@
+{
+  "name": "markifact-keyword-research",
+  "displayName": "Keyword Research by Markifact",
+  "version": "1.0.14",
+  "description": "Research keywords in Claude. Markifact's Keyword Research MCP pulls search volume, CPC, difficulty, intent and keyword ideas from Google Ads Keyword Planner, Microsoft Ads, Semrush, Ahrefs or DataForSEO, adds Google Trends and live search results, and finds the keywords competitors rank and bid on.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "keyword research",
+    "search volume",
+    "keyword planner",
+    "keyword ideas",
+    "keyword difficulty",
+    "cpc",
+    "search intent",
+    "keyword gap",
+    "competitor keywords",
+    "semrush",
+    "ahrefs",
+    "dataforseo",
+    "google trends",
+    "markifact",
+    "mcp",
+    "claude",
+    "keyword research mcp"
+  ]
+}
