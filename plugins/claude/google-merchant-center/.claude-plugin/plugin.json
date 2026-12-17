@@ -1,7 +1,7 @@
 {
   "name": "markifact-merchant-center",
   "displayName": "Google Merchant Center (Markifact)",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "description": "Fix, manage and report on Merchant Center in Claude. Markifact's Google Merchant Center MCP finds disapproved products, updates products, promotions and shipping, and reports on product performance, price benchmarks and best sellers. Every change waits for your approval.",
   "author": {
     "name": "Markifact",
