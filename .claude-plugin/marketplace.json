@@ -376,7 +376,7 @@
     {
       "name": "markifact-merchant-center",
       "source": "./plugins/claude/google-merchant-center",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "description": "Fix, manage and report on Merchant Center in Claude. Markifact's Google Merchant Center MCP finds disapproved products, updates products, promotions and shipping, and reports on product performance, price benchmarks and best sellers. Every change waits for your approval.",
       "homepage": "https://www.markifact.com/google-merchant-center-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",
