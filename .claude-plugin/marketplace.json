@@ -732,6 +732,27 @@
       }
     },
     {
+      "name": "markifact-ga4-audit",
+      "source": "./plugins/claude/ga4-audit",
+      "version": "1.0.14",
+      "description": "Audit Google Analytics 4 in Claude. Markifact's GA4 Audit runs 58 checks on a GA4 property, from settings, retention, attribution and data streams to traffic quality, events, key events, ecommerce, integrations and personal data in URLs, scores each one Pass, Evaluate or Fail, and fixes what it can after your approval.",
+      "homepage": "https://www.markifact.com/blog/audit-ga4-with-claude",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "ga4",
+        "google-analytics",
+        "analytics-audit",
+        "tracking",
+        "data-quality"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",

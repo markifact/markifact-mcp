@@ -56,6 +56,7 @@ for p in [
     "plugins/claude/pinterest/.claude-plugin/plugin.json",
     "plugins/claude/social-media/.claude-plugin/plugin.json",
     "plugins/claude/keyword-research/.claude-plugin/plugin.json",
+    "plugins/claude/ga4-audit/.claude-plugin/plugin.json",
     ".claude-plugin/marketplace.json",
     ".cursor-plugin/plugin.json",
     ".openclaw-plugin/plugin.json",
