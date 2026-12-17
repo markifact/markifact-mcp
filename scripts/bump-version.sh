@@ -31,7 +31,6 @@ for p in [
     "plugins/claude/google-analytics/.claude-plugin/plugin.json",
     "plugins/claude/google-search-console/.claude-plugin/plugin.json",
     "plugins/claude/google-tag-manager/.claude-plugin/plugin.json",
-    "plugins/claude/gtm/.claude-plugin/plugin.json",
     "plugins/claude/linkedin-ads/.claude-plugin/plugin.json",
     "plugins/claude/tiktok-ads/.claude-plugin/plugin.json",
     "plugins/claude/microsoft-ads/.claude-plugin/plugin.json",

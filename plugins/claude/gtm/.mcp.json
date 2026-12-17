@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "Markifact": {
-      "type": "http",
-      "url": "https://api.markifact.com/mcp"
-    }
-  }
-}

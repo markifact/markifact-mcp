@@ -206,27 +206,6 @@
       }
     },
     {
-      "name": "markifact-gtm",
-      "source": "./plugins/claude/gtm",
-      "version": "1.0.14",
-      "description": "Audit, build and publish Google Tag Manager in Claude. Markifact's Google Tag Manager MCP reviews containers, creates and updates tags, triggers and variables, previews workspaces and publishes versions for web and server containers. Every change waits for your approval.",
-      "homepage": "https://www.markifact.com/google-tag-manager-mcp",
-      "repository": "https://github.com/markifact/markifact-mcp",
-      "license": "MIT",
-      "category": "marketing",
-      "tags": [
-        "google-tag-manager",
-        "gtm",
-        "tracking",
-        "tag-management",
-        "conversion-tracking"
-      ],
-      "author": {
-        "name": "Markifact",
-        "email": "contact@markifact.com"
-      }
-    },
-    {
       "name": "markifact-linkedin-ads",
       "source": "./plugins/claude/linkedin-ads",
       "version": "1.0.14",
@@ -397,7 +376,7 @@
     {
       "name": "markifact-merchant-center",
       "source": "./plugins/claude/google-merchant-center",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "description": "Fix, manage and report on Merchant Center in Claude. Markifact's Google Merchant Center MCP finds disapproved products, updates products, promotions and shipping, and reports on product performance, price benchmarks and best sellers. Every change waits for your approval.",
       "homepage": "https://www.markifact.com/google-merchant-center-mcp",
       "repository": "https://github.com/markifact/markifact-mcp",

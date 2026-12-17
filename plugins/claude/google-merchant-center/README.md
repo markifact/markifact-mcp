@@ -1,4 +1,4 @@
-# Google Merchant Center (Markifact)
+# Google Merchant Center by Markifact
 
 Fix, manage and report on Merchant Center in Claude. Markifact's Google Merchant Center MCP finds disapproved products, updates products, promotions and shipping, and reports on product performance, price benchmarks and best sellers. Every change waits for your approval.
 
