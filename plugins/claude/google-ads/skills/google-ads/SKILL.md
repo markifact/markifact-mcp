@@ -22,7 +22,7 @@ Use the Markifact tools for every Google Ads task. Follow the find, inspect, run
 
 ## Audits
 
-A useful first audit covers:
+For a full account audit, use the `google-ads-audit` skill. For a quick check, cover:
 
 - **Wasted spend:** search terms with cost and no conversions, as candidate negatives
 - **Budget limits:** campaigns losing impression share to budget

@@ -1,7 +1,7 @@
 {
   "name": "markifact-google-ads",
   "displayName": "Google Ads by Markifact",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "icon": "./.claude-plugin/icon.png",
   "description": "Create, manage and report on Google Ads in Claude. Markifact's Google Ads MCP builds Search and Performance Max campaigns and responsive search ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval.",
   "author": {
