@@ -1,6 +1,6 @@
 ---
 name: seo
-description: Do SEO work through Markifact. Use for Google Search Console and Bing Webmaster reports, URL inspection, sitemaps and URL submission, keyword research, rank checks, backlinks, competitor gaps and page speed, with Semrush, Ahrefs or DataForSEO when the user has them connected.
+description: Do SEO work through Markifact. Use for Google Search Console and Bing Webmaster reports, URL inspection, sitemaps and URL submission, keyword research, rank checks, backlinks, competitor gaps, Google Trends and page speed, with Semrush, Ahrefs or DataForSEO when the user has them connected.
 ---
 
 # SEO
@@ -17,6 +17,7 @@ Use the Markifact tools for every SEO task. Follow the find, inspect, run flow f
 | Bing indexing | `bing_webmaster_submit_urls`, `bing_webmaster_submit_sitemap`, `bing_webmaster_block_urls` |
 | Keywords, competitors, backlinks | operations starting with `semrush_`, `ahrefs_` or `dataforseo_` |
 | Live Google results | `google_search_serp` |
+| Search interest and trending searches | `google_trends_explore`, `google_trends_trending_now` |
 | Page speed | `pagespeed_insights_analyze_url` |
 
 Semrush, Ahrefs and DataForSEO each need the user's own connection and bill the user's own plan. Use the one the user has connected; run `list_connections` when unsure, and never mix two of them in one comparison.

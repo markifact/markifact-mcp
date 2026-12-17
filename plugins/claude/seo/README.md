@@ -1,6 +1,6 @@
 # SEO by Markifact
 
-Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO. Every change waits for your approval.
+Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO, and search interest with Google Trends. Every change waits for your approval.
 
 Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms through one hosted MCP server. This plugin focuses on SEO.
 
@@ -17,6 +17,7 @@ Markifact connects Claude to Google Ads, Meta Ads and 50+ marketing platforms th
 - **Keyword research:** volumes, difficulty, ideas and questions from Semrush, Ahrefs or DataForSEO
 - **Competitors and backlinks:** keyword gaps, organic competitors, top pages, backlinks and referring domains
 - **Technical checks:** PageSpeed and Core Web Vitals, Bing crawl stats and crawl issues
+- **Search trends:** interest over time and by region, related queries and today's trending searches from Google Trends
 
 ## What it adds
 

@@ -440,7 +440,7 @@
       "name": "markifact-seo",
       "source": "./plugins/claude/seo",
       "version": "1.0.14",
-      "description": "Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO. Every change waits for your approval.",
+      "description": "Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO, and search interest with Google Trends. Every change waits for your approval.",
       "homepage": "https://www.markifact.com",
       "repository": "https://github.com/markifact/markifact-mcp",
       "license": "MIT",
@@ -450,7 +450,8 @@
         "search-console",
         "keyword-research",
         "backlinks",
-        "technical-seo"
+        "technical-seo",
+        "google-trends"
       ],
       "author": {
         "name": "Markifact",
