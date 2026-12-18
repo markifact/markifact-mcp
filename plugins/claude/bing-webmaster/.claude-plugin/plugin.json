@@ -1,0 +1,35 @@
+{
+  "name": "markifact-bing-webmaster",
+  "displayName": "Bing Webmaster Tools by Markifact",
+  "version": "1.0.14",
+  "description": "Manage and report on Bing Webmaster Tools in Claude. Markifact's Bing Webmaster Tools MCP submits URLs and sitemaps, blocks and unblocks URLs and adds and verifies sites, and reports on Bing clicks, impressions, positions, crawl stats and keyword research. Every change waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/bing-webmaster-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "bing",
+    "bing webmaster tools",
+    "bing webmaster",
+    "bing seo",
+    "bing search performance",
+    "url submission",
+    "sitemaps",
+    "indexing",
+    "crawl stats",
+    "keyword research",
+    "seo",
+    "markifact",
+    "mcp",
+    "claude",
+    "bing webmaster mcp"
+  ]
+}

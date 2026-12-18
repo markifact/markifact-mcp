@@ -13,7 +13,7 @@ Use the Markifact tools for every SEO task. Follow the find, inspect, run flow f
 |---|---|
 | Google rankings and traffic | `gsc_select_accounts`, `gsc_get_report`, `gsc_list_report_fields` |
 | Google indexing | `gsc_inspect_url`, `gsc_list_sitemaps`, `gsc_submit_sitemap` |
-| Bing rankings, traffic and crawling | `bing_webmaster_select_accounts`, `bing_webmaster_get_report`, `bing_webmaster_get_crawl_stats`, `bing_webmaster_list_crawl_issues` |
+| Bing rankings, traffic and crawling | `bing_webmaster_select_accounts`, `bing_webmaster_get_report`, `bing_webmaster_get_crawl_stats` |
 | Bing indexing | `bing_webmaster_submit_urls`, `bing_webmaster_submit_sitemap`, `bing_webmaster_block_urls` |
 | Keywords, competitors, backlinks | operations starting with `semrush_`, `ahrefs_` or `dataforseo_` |
 | Live Google results | `google_search_serp` |

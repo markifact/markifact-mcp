@@ -1,7 +1,7 @@
 {
   "name": "markifact-seo",
   "displayName": "SEO by Markifact",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO, and search interest with Google Trends. Every change waits for your approval.",
   "author": {
     "name": "Markifact",

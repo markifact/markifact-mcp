@@ -439,7 +439,7 @@
     {
       "name": "markifact-seo",
       "source": "./plugins/claude/seo",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "description": "Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO, and search interest with Google Trends. Every change waits for your approval.",
       "homepage": "https://www.markifact.com",
       "repository": "https://github.com/markifact/markifact-mcp",
@@ -746,6 +746,27 @@
         "analytics-audit",
         "tracking",
         "data-quality"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-bing-webmaster",
+      "source": "./plugins/claude/bing-webmaster",
+      "version": "1.0.14",
+      "description": "Manage and report on Bing Webmaster Tools in Claude. Markifact's Bing Webmaster Tools MCP submits URLs and sitemaps, blocks and unblocks URLs and adds and verifies sites, and reports on Bing clicks, impressions, positions, crawl stats and keyword research. Every change waits for your approval.",
+      "homepage": "https://www.markifact.com/bing-webmaster-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "bing",
+        "seo",
+        "search-console",
+        "indexing",
+        "search-analytics"
       ],
       "author": {
         "name": "Markifact",
