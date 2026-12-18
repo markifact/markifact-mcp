@@ -1,0 +1,35 @@
+{
+  "name": "markifact-google-data-manager",
+  "displayName": "Google Data Manager by Markifact",
+  "version": "1.0.14",
+  "description": "Upload offline conversions and Customer Match lists in Claude. Markifact's Google Data Manager MCP sends offline and enhanced conversions to Google Ads, Floodlight and Google Analytics, adds or removes Customer Match audience members, and checks how each upload was processed. Every upload waits for your approval.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/google-data-manager-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "google data manager",
+    "data manager api",
+    "offline conversions",
+    "offline conversion import",
+    "enhanced conversions",
+    "enhanced conversions for leads",
+    "customer match",
+    "google ads conversions",
+    "gclid",
+    "floodlight",
+    "first-party data",
+    "markifact",
+    "mcp",
+    "claude",
+    "google data manager mcp"
+  ]
+}

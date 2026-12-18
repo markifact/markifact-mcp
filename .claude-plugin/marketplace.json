@@ -774,6 +774,111 @@
       }
     },
     {
+      "name": "markifact-microsoft-clarity",
+      "source": "./plugins/claude/microsoft-clarity",
+      "version": "1.0.14",
+      "description": "Report on Microsoft Clarity in Claude. Markifact's Microsoft Clarity MCP pulls sessions, engagement, scroll depth, rage and dead clicks and JavaScript errors by page, device, country or source, finds session recordings to watch, and reports AI citations and AI crawler activity. It never changes your Clarity project.",
+      "homepage": "https://www.markifact.com/microsoft-clarity-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "microsoft-clarity",
+        "ux-analytics",
+        "session-recordings",
+        "ai-visibility",
+        "web-analytics"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-bigquery",
+      "source": "./plugins/claude/bigquery",
+      "version": "1.0.14",
+      "description": "Query and manage BigQuery in Claude. Markifact's BigQuery MCP runs SQL on your datasets, lists projects, datasets and tables, reads table schemas, and creates datasets and tables and inserts rows after your approval. Connect with Google sign-in or a service account.",
+      "homepage": "https://www.markifact.com/bigquery-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "bigquery",
+        "data-warehouse",
+        "sql",
+        "google-cloud",
+        "marketing-data"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-google-data-manager",
+      "source": "./plugins/claude/google-data-manager",
+      "version": "1.0.14",
+      "description": "Upload offline conversions and Customer Match lists in Claude. Markifact's Google Data Manager MCP sends offline and enhanced conversions to Google Ads, Floodlight and Google Analytics, adds or removes Customer Match audience members, and checks how each upload was processed. Every upload waits for your approval.",
+      "homepage": "https://www.markifact.com/google-data-manager-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "google-ads",
+        "offline-conversions",
+        "customer-match",
+        "conversion-tracking",
+        "first-party-data"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-apple-ads",
+      "source": "./plugins/claude/apple-ads",
+      "version": "1.0.14",
+      "description": "Report on Apple Ads in Claude. Markifact's Apple Ads MCP pulls campaign, ad group, ad, keyword and search term reports with spend, impressions, taps, installs, cost per tap and cost per install, by day, country, device, age or gender. It never changes your campaigns.",
+      "homepage": "https://www.markifact.com/apple-ads-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "apple-ads",
+        "apple-search-ads",
+        "app-marketing",
+        "ppc",
+        "reporting"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
+      "name": "markifact-adjust",
+      "source": "./plugins/claude/adjust",
+      "version": "1.0.14",
+      "description": "Report on Adjust in Claude. Markifact's Adjust MCP pulls installs, cost, revenue, ROAS, retention cohorts, SKAdNetwork and fraud reports for your apps, by network, campaign, ad group, creative, country and platform. It never changes your Adjust setup.",
+      "homepage": "https://www.markifact.com/adjust-mcp",
+      "repository": "https://github.com/markifact/markifact-mcp",
+      "license": "MIT",
+      "category": "marketing",
+      "tags": [
+        "adjust",
+        "mobile-measurement",
+        "app-attribution",
+        "app-marketing",
+        "reporting"
+      ],
+      "author": {
+        "name": "Markifact",
+        "email": "contact@markifact.com"
+      }
+    },
+    {
       "name": "google-ads",
       "source": {
         "source": "github",

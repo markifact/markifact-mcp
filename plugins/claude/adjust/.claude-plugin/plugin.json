@@ -1,0 +1,36 @@
+{
+  "name": "markifact-adjust",
+  "displayName": "Adjust by Markifact",
+  "version": "1.0.14",
+  "description": "Report on Adjust in Claude. Markifact's Adjust MCP pulls installs, cost, revenue, ROAS, retention cohorts, SKAdNetwork and fraud reports for your apps, by network, campaign, ad group, creative, country and platform. It never changes your Adjust setup.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/adjust-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "adjust",
+    "adjust mmp",
+    "mobile measurement",
+    "mmp",
+    "app attribution",
+    "app installs",
+    "roas",
+    "cohorts",
+    "retention",
+    "skadnetwork",
+    "ad fraud",
+    "app marketing",
+    "markifact",
+    "mcp",
+    "claude",
+    "adjust mcp"
+  ]
+}

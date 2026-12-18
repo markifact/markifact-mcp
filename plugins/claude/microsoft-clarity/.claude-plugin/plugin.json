@@ -1,0 +1,36 @@
+{
+  "name": "markifact-microsoft-clarity",
+  "displayName": "Microsoft Clarity by Markifact",
+  "version": "1.0.14",
+  "description": "Report on Microsoft Clarity in Claude. Markifact's Microsoft Clarity MCP pulls sessions, engagement, scroll depth, rage and dead clicks and JavaScript errors by page, device, country or source, finds session recordings to watch, and reports AI citations and AI crawler activity. It never changes your Clarity project.",
+  "author": {
+    "name": "Markifact",
+    "email": "contact@markifact.com",
+    "url": "https://www.markifact.com"
+  },
+  "homepage": "https://www.markifact.com/microsoft-clarity-mcp",
+  "documentationUrl": "https://docs.markifact.com",
+  "supportUrl": "https://www.markifact.com/contact",
+  "privacyPolicyUrl": "https://www.markifact.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.markifact.com/terms-conditions",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "license": "MIT",
+  "keywords": [
+    "microsoft clarity",
+    "clarity",
+    "session recordings",
+    "heatmaps",
+    "rage clicks",
+    "dead clicks",
+    "user behavior",
+    "ux analytics",
+    "core web vitals",
+    "ai visibility",
+    "ai citations",
+    "ai crawlers",
+    "markifact",
+    "mcp",
+    "claude",
+    "microsoft clarity mcp"
+  ]
+}
